@@ -1,3 +1,6 @@
+SUBMISSION WAS CLOSED WHEN I WAS MAKING.................... IM DOING DAY 3
+
+
 Day 2,
 
 a christmas version of flappy bird, made with godot 
@@ -20,3 +23,5 @@ How to run
 
 
 made with [godot](https://godotengine.org/)
+
+
