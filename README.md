@@ -1,4 +1,3 @@
-# SUBMISSION WERE CLOSED WHILE I WAS CREATING.................... IM DOING DAY 3 
 
 
 Day 2,
