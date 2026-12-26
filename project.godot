@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="adventflappybird"
-run/main_scene="uid://dpqcxrd0mf8vy"
+run/main_scene="uid://cbhapubw7sgkm"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
